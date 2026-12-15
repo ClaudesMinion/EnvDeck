@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=EnvDeck
+Comment=Per-game environment variables for Steam, Lutris, Heroic and Faugus
+Exec=envdeck
+Icon=envdeck
+Categories=Game;Settings;
+Terminal=false
